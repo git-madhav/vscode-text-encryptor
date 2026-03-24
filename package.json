@@ -3,8 +3,12 @@
   "displayName": "VS Code Text Encryptor",
   "description": "Encrypt and decrypt text files with strong AES-256-GCM encryption",
   "version": "1.0.0",
-  "author": "Your Name",
+  "author": "Madhav Gentela",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/git-madhav/vscode-text-encryptor.git"
+  },
   "publisher": "YourPublisher",
   "engines": {
     "vscode": "^1.75.0"
